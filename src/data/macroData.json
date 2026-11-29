@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "November 28, 2026",
+  "lastUpdated": "November 29, 2026",
   "executiveSummary": [
-    "As of November 28, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of November 29, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 189,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "summary": "Latest AI discussion on Hacker News: Crowdsourcing AI Agents to Solve P Equals NP. Points: 86. (Source: Hacker News)",
+          "url": "https://pequalnp.com/pnp"
+        },
+        {
+          "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+          "summary": "Latest AI discussion on Hacker News: Character.ai Bankruptcy Auctions 21M Users' Private Conversations. Points: 73. (Source: Hacker News)",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/"
+        },
+        {
+          "title": "If AI takes every job who will buy things?",
+          "summary": "Latest AI discussion on Hacker News: If AI takes every job who will buy things?. Points: 66. (Source: Hacker News)",
+          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things"
+        },
+        {
           "title": "AI Isn't That Dangerous",
-          "summary": "Latest AI discussion on Hacker News: AI Isn't That Dangerous. Points: 53. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: AI Isn't That Dangerous. Points: 59. (Source: Hacker News)",
           "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous"
         },
         {
           "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "summary": "Latest AI discussion on Hacker News: Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run. Points: 53. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run. Points: 137. (Source: Hacker News)",
           "url": "https://github.com/RiccardoSottini/AffrescoUI"
-        },
-        {
-          "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-          "summary": "Latest AI discussion on Hacker News: Woman evicted after landlord's AI assistant told her she could delay rent. Points: 208. (Source: Hacker News)",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
-        },
-        {
-          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "summary": "Latest AI discussion on Hacker News: Prospero: Bloat-free, native AI coding harness with ImGui. Points: 86. (Source: Hacker News)",
-          "url": "https://github.com/skeeto/prospero"
-        },
-        {
-          "title": "I'm Scared of AI",
-          "summary": "Latest AI discussion on Hacker News: I'm Scared of AI. Points: 218. (Source: Hacker News)",
-          "url": "https://thesoapbox.email/archive/3"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Neuralink's brain chip enters the big leagues",
-          "summary": "PLUS: Amazon workers launch Black Friday strikes...",
-          "url": "https://www.therundown.ai/articles/neuralink-brain-chip-enters-the-big-leagues"
+          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "summary": "Latest AI discussion on Hacker News: The AI-designed USB-C LTE Modem is built, and it makes calls. Points: 47. (Source: Hacker News)",
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/"
         },
         {
-          "title": "US Air Force's cloud computing platform hacked",
-          "summary": "Latest AI discussion on Hacker News: US Air Force's cloud computing platform hacked. Points: 354. (Source: Hacker News)",
-          "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163"
+          "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+          "summary": "Latest AI discussion on Hacker News: AI labs sitting on 'bombshell' revelations, experts warn. Points: 42. (Source: Hacker News)",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
         },
         {
-          "title": "AI on brink of making online security useless, mathematicians fear",
-          "summary": "Latest AI discussion on Hacker News: AI on brink of making online security useless, mathematicians fear. Points: 119. (Source: Hacker News)",
-          "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8"
+          "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+          "summary": "Latest AI discussion on Hacker News: Woman evicted after landlord's AI assistant told her she could delay rent. Points: 229. (Source: Hacker News)",
+          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
         },
         {
-          "title": "AI takes a swing at physics' biggest puzzle",
-          "summary": "PLUS: Give jobs to Nod, the personal agent from n8n...",
-          "url": "https://www.therundown.ai/articles/ai-takes-a-swing-at-physics-biggest-puzzle"
+          "title": "Banks look to dump AI debt",
+          "summary": "Latest AI discussion on Hacker News: Banks look to dump AI debt. Points: 39. (Source: Hacker News)",
+          "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt"
         },
         {
-          "title": "Group chat where your AI talks behind your back",
-          "summary": "Latest AI discussion on Hacker News: Group chat where your AI talks behind your back. Points: 726. (Source: Hacker News)",
-          "url": "https://construct22.com/"
+          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "summary": "Latest AI discussion on Hacker News: Prospero: Bloat-free, native AI coding harness with ImGui. Points: 88. (Source: Hacker News)",
+          "url": "https://github.com/skeeto/prospero"
         }
       ]
     },
