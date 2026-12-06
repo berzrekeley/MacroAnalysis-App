@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 5, 2026",
+  "lastUpdated": "December 6, 2026",
   "executiveSummary": [
-    "As of December 5, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 6, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "summary": "Latest AI discussion on Hacker News: Make Me a Million-Bench: a benchmark where AIs build companies in the real world. Points: 240. (Source: Hacker News)",
-          "url": "https://andonlabs.com/evals/mmm-bench"
+          "title": "Time to Replace the Managers with AI?",
+          "summary": "Latest AI discussion on Hacker News: Time to Replace the Managers with AI?. Points: 46. (Source: Hacker News)",
+          "url": "https://openexecutive.ai"
         },
         {
-          "title": "Who is accountable for the acts of AI systems?",
-          "summary": "Latest AI discussion on Hacker News: Who is accountable for the acts of AI systems?. Points: 56. (Source: Hacker News)",
-          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility"
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "summary": "Latest AI discussion on Hacker News: Brazil Sends Google the Bill for YouTube's Fake AI Doctors. Points: 195. (Source: Hacker News)",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
         },
         {
-          "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-          "summary": "Latest AI discussion on Hacker News: Bitcoin drops below $50k on fears AI will crack its encryption. Points: 52. (Source: Hacker News)",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+          "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+          "summary": "Latest AI discussion on Hacker News: Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning. Points: 60. (Source: Hacker News)",
+          "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
         },
         {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "summary": "Latest AI discussion on Hacker News: Did AI rediscover a cryptographic attack NSA had known since 2015?. Points: 969. (Source: Hacker News)",
-          "url": "https://an.dywa.ng/ecc.html"
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": "Latest AI discussion on Hacker News: AI Cyberattack on the Government of Canada has left defence vulnerable. Points: 82. (Source: Hacker News)",
+          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
         },
         {
-          "title": "Banks have a dirty little data-sharing secret",
-          "summary": "PLUS: Meta to launch an IRL app...",
-          "url": "https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret"
+          "title": "AI data centers are paying up to 20x more than homebuilders for land",
+          "summary": "Latest AI discussion on Hacker News: AI data centers are paying up to 20x more than homebuilders for land. Points: 30. (Source: Hacker News)",
+          "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "summary": "Latest AI discussion on Hacker News: Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill). Points: 610. (Source: Hacker News)",
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "summary": "Latest AI discussion on Hacker News: AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment. Points: 148. (Source: Hacker News)",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
         },
         {
-          "title": "Ask HN: What non-AI products are you working on?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: What non-AI products are you working on?. Points: 82. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50760079"
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "summary": "Latest AI discussion on Hacker News: Make Me a Million-Bench: a benchmark where AIs build companies in the real world. Points: 277. (Source: Hacker News)",
+          "url": "https://andonlabs.com/evals/mmm-bench"
         },
         {
-          "title": "AI discoveries trigger Big Tech’s encryption alarm",
-          "summary": "PLUS: Turn survey comments into a chart with AI...",
-          "url": "https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm"
+          "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+          "summary": "Latest AI discussion on Hacker News: Show HN: AI tools that run in browser via WebGPU with no uploads. Points: 39. (Source: Hacker News)",
+          "url": "https://offlaneai.com/"
         },
         {
-          "title": "Intellectual Debt After Generative AI",
-          "summary": "Latest AI discussion on Hacker News: Intellectual Debt After Generative AI. Points: 659. (Source: Hacker News)",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+          "title": "Who is accountable for the acts of AI systems?",
+          "summary": "Latest AI discussion on Hacker News: Who is accountable for the acts of AI systems?. Points: 57. (Source: Hacker News)",
+          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility"
         },
         {
-          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-          "summary": "Latest AI discussion on Hacker News: OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\". Points: 365. (Source: Hacker News)",
-          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+          "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+          "summary": "Latest AI discussion on Hacker News: Bitcoin drops below $50k on fears AI will crack its encryption. Points: 52. (Source: Hacker News)",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
         }
       ]
     },
