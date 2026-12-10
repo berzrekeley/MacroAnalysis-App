@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 8, 2026",
+  "lastUpdated": "December 10, 2026",
   "executiveSummary": [
-    "As of December 8, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 10, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -27,7 +27,7 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.22%",
+      "value": "0.14%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
@@ -39,7 +39,7 @@
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.79%",
+      "value": "4.83%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Why I worry about superhuman AI persuasion",
-          "summary": "Latest AI discussion on Hacker News: Why I worry about superhuman AI persuasion. Points: 37. (Source: Hacker News)",
-          "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion"
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "summary": "Latest AI discussion on Hacker News: After Oakland installed classroom air purifiers, kids missed less school. Points: 273. (Source: Hacker News)",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
         },
         {
-          "title": "State of AI, 2026",
-          "summary": "Latest AI discussion on Hacker News: State of AI, 2026. Points: 202. (Source: Hacker News)",
-          "url": "https://openrouter.ai/state-of-ai/2026"
+          "title": "How much water and electricity does AI use?",
+          "summary": "Latest AI discussion on Hacker News: How much water and electricity does AI use?. Points: 141. (Source: Hacker News)",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
         },
         {
-          "title": "Real-time AI avatar has a Shaq-sized moment",
-          "summary": "PLUS: Go from photo to flowchart with AI...",
-          "url": "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment"
+          "title": "AI's water use is colossal – scientists are now revealing just how big",
+          "summary": "Latest AI discussion on Hacker News: AI's water use is colossal – scientists are now revealing just how big. Points: 51. (Source: Hacker News)",
+          "url": "https://www.nature.com/articles/d41586-026-04017-8"
         },
         {
-          "title": "AI circular financing, mapped: is there an AI bubble?",
-          "summary": "Latest AI discussion on Hacker News: AI circular financing, mapped: is there an AI bubble?. Points: 58. (Source: Hacker News)",
-          "url": "https://ai-circular-economy.com/"
+          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+          "summary": "Latest AI discussion on Hacker News: Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds. Points: 115. (Source: Hacker News)",
+          "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
         },
         {
-          "title": "Is Amazon's writing culture collapsing because of AI?",
-          "summary": "Latest AI discussion on Hacker News: Is Amazon's writing culture collapsing because of AI?. Points: 44. (Source: Hacker News)",
-          "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/"
+          "title": "Why are we taking AI executives seriously?",
+          "summary": "Latest AI discussion on Hacker News: Why are we taking AI executives seriously?. Points: 710. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50822944"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "summary": "Latest AI discussion on Hacker News: NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'. Points: 118. (Source: Hacker News)",
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/"
+          "title": "Google’s new Banana brings editing to the forefront",
+          "summary": "PLUS: Get organized for tax time with AI...",
+          "url": "https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront"
         },
         {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: Is AI \"Skill\" Irrelevant?. Points: 473. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50796504"
+          "title": "AI made me quit my developer career",
+          "summary": "Latest AI discussion on Hacker News: AI made me quit my developer career. Points: 111. (Source: Hacker News)",
+          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/"
         },
         {
-          "title": "Beijing wants an off switch for robot emotions",
-          "summary": "PLUS: Things are getting messy at Foundation...",
-          "url": "https://www.therundown.ai/articles/beijing-wants-an-off-switch-for-robot-emotions"
+          "title": "Why I worry about superhuman AI persuasion",
+          "summary": "Latest AI discussion on Hacker News: Why I worry about superhuman AI persuasion. Points: 60. (Source: Hacker News)",
+          "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion"
         },
         {
-          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-          "summary": "Latest AI discussion on Hacker News: A California lawmaker wants to stop AI from being used to write the state's laws. Points: 30. (Source: Hacker News)",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+          "title": "I am curious about the anti-AI motivations",
+          "summary": "Latest AI discussion on Hacker News: I am curious about the anti-AI motivations. Points: 491. (Source: Hacker News)",
+          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
         },
         {
-          "title": "The NSA's quiet brake on frontier AI",
-          "summary": "PLUS: Find out which Copilot you have at work...",
-          "url": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai"
+          "title": "State of AI, 2026",
+          "summary": "Latest AI discussion on Hacker News: State of AI, 2026. Points: 609. (Source: Hacker News)",
+          "url": "https://openrouter.ai/state-of-ai/2026"
         }
       ]
     },
