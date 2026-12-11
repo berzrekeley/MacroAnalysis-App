@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "December 10, 2026",
+  "lastUpdated": "December 11, 2026",
   "executiveSummary": [
-    "As of December 10, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at NaN%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
-    "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
+    "As of December 11, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "The labor market, a key pillar of support, shows 193,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
     {
@@ -27,19 +27,19 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.14%",
+      "value": "0.15%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "5.01%",
+      "value": "4.92%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.83%",
+      "value": "4.78%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -69,7 +69,7 @@
     },
     {
       "title": "Initial Jobless Claims",
-      "value": "181,000",
+      "value": "193,000",
       "status": "Stable - primary pillar of support",
       "type": "neutral"
     },
@@ -81,12 +81,19 @@
     },
     {
       "title": "CPI (YoY)",
-      "value": "NaN%",
+      "value": "3.73%",
       "status": "Stable - tracking within range",
       "type": "neutral"
     }
   ],
   "adpWeeklyData": [
+    {
+      "week": "Dec 5",
+      "fullDate": "Dec 5, 2026",
+      "number": 193000,
+      "delta": 12000,
+      "deltaPct": 6.63
+    },
     {
       "week": "Nov 28",
       "fullDate": "Nov 28, 2026",
@@ -189,13 +196,6 @@
       "week": "Aug 22",
       "fullDate": "Aug 22, 2026",
       "number": 204000,
-      "delta": -3000,
-      "deltaPct": -1.45
-    },
-    {
-      "week": "Aug 15",
-      "fullDate": "Aug 15, 2026",
-      "number": 207000,
       "delta": 0,
       "deltaPct": 0
     }
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "After Oakland installed classroom air purifiers, kids missed less school",
-          "summary": "Latest AI discussion on Hacker News: After Oakland installed classroom air purifiers, kids missed less school. Points: 273. (Source: Hacker News)",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+          "summary": "Latest AI discussion on Hacker News: Two House bills target open-weight AI with KYC checks and weight-release bans. Points: 178. (Source: Hacker News)",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910"
         },
         {
-          "title": "How much water and electricity does AI use?",
-          "summary": "Latest AI discussion on Hacker News: How much water and electricity does AI use?. Points: 141. (Source: Hacker News)",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+          "summary": "Latest AI discussion on Hacker News: Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us. Points: 118. (Source: Hacker News)",
+          "url": "https://www.youtube.com/watch?v=claxN4oxDuY"
         },
         {
-          "title": "AI's water use is colossal – scientists are now revealing just how big",
-          "summary": "Latest AI discussion on Hacker News: AI's water use is colossal – scientists are now revealing just how big. Points: 51. (Source: Hacker News)",
-          "url": "https://www.nature.com/articles/d41586-026-04017-8"
+          "title": "What 490k people told Anthropic they want from AI",
+          "summary": "Latest AI discussion on Hacker News: What 490k people told Anthropic they want from AI. Points: 88. (Source: Hacker News)",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
         },
         {
-          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-          "summary": "Latest AI discussion on Hacker News: Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds. Points: 115. (Source: Hacker News)",
-          "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+          "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+          "summary": "Latest AI discussion on Hacker News: Does YC still accept non-AI startups since most of the hype is all about AI?. Points: 133. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50840177"
         },
         {
-          "title": "Why are we taking AI executives seriously?",
-          "summary": "Latest AI discussion on Hacker News: Why are we taking AI executives seriously?. Points: 710. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50822944"
+          "title": "OpenAI tries to settle the AI water debate",
+          "summary": "PLUS: Talk to AI instead of typing...",
+          "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Google’s new Banana brings editing to the forefront",
-          "summary": "PLUS: Get organized for tax time with AI...",
-          "url": "https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront"
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "summary": "Latest AI discussion on Hacker News: A bill to provide for federal oversight of frontier AI [pdf]. Points: 422. (Source: Hacker News)",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
         },
         {
-          "title": "AI made me quit my developer career",
-          "summary": "Latest AI discussion on Hacker News: AI made me quit my developer career. Points: 111. (Source: Hacker News)",
-          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/"
+          "title": "Google AI Ultra plan in eligible coding agents",
+          "summary": "Latest AI discussion on Hacker News: Google AI Ultra plan in eligible coding agents. Points: 94. (Source: Hacker News)",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
         },
         {
-          "title": "Why I worry about superhuman AI persuasion",
-          "summary": "Latest AI discussion on Hacker News: Why I worry about superhuman AI persuasion. Points: 60. (Source: Hacker News)",
-          "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion"
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "summary": "Latest AI discussion on Hacker News: After Oakland installed classroom air purifiers, kids missed less school. Points: 731. (Source: Hacker News)",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
         },
         {
-          "title": "I am curious about the anti-AI motivations",
-          "summary": "Latest AI discussion on Hacker News: I am curious about the anti-AI motivations. Points: 491. (Source: Hacker News)",
-          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
+          "title": "How much water and electricity does AI use?",
+          "summary": "Latest AI discussion on Hacker News: How much water and electricity does AI use?. Points: 259. (Source: Hacker News)",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
         },
         {
-          "title": "State of AI, 2026",
-          "summary": "Latest AI discussion on Hacker News: State of AI, 2026. Points: 609. (Source: Hacker News)",
-          "url": "https://openrouter.ai/state-of-ai/2026"
+          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+          "summary": "Latest AI discussion on Hacker News: Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds. Points: 117. (Source: Hacker News)",
+          "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
         }
       ]
     },
