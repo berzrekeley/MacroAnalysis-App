@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 11, 2026",
+  "lastUpdated": "December 12, 2026",
   "executiveSummary": [
-    "As of December 11, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 12, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 193,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -27,13 +27,13 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.15%",
+      "value": "0.14%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "4.92%",
+      "value": "4.93%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-          "summary": "Latest AI discussion on Hacker News: Two House bills target open-weight AI with KYC checks and weight-release bans. Points: 178. (Source: Hacker News)",
-          "url": "https://twitter.com/superalesha/status/2130956967006908910"
+          "title": "Ask HN: Technical books for learning AI?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: Technical books for learning AI?. Points: 127. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50854831"
         },
         {
-          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-          "summary": "Latest AI discussion on Hacker News: Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us. Points: 118. (Source: Hacker News)",
-          "url": "https://www.youtube.com/watch?v=claxN4oxDuY"
+          "title": "Anthropic's Dario Amodei is TIME's Person of the Year",
+          "summary": "PLUS: Research a topic and turn it into a deck with AI...",
+          "url": "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
         },
         {
-          "title": "What 490k people told Anthropic they want from AI",
-          "summary": "Latest AI discussion on Hacker News: What 490k people told Anthropic they want from AI. Points: 88. (Source: Hacker News)",
-          "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "summary": "Latest AI discussion on Hacker News: OpenFace – A permanent archive for open-source AI models. Points: 910. (Source: Hacker News)",
+          "url": "https://openface.co/"
         },
         {
-          "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-          "summary": "Latest AI discussion on Hacker News: Does YC still accept non-AI startups since most of the hype is all about AI?. Points: 133. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50840177"
+          "title": "How to make real pixel art games with AI",
+          "summary": "Latest AI discussion on Hacker News: How to make real pixel art games with AI. Points: 241. (Source: Hacker News)",
+          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
         },
         {
-          "title": "OpenAI tries to settle the AI water debate",
-          "summary": "PLUS: Talk to AI instead of typing...",
-          "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate"
+          "title": "Is your son an open source AI hacker?",
+          "summary": "Latest AI discussion on Hacker News: Is your son an open source AI hacker?. Points: 1100. (Source: Hacker News)",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": "Latest AI discussion on Hacker News: A bill to provide for federal oversight of frontier AI [pdf]. Points: 422. (Source: Hacker News)",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "summary": "Latest AI discussion on Hacker News: US govt and frontier AI labs plotting to kill off open-weight AI models?. Points: 930. (Source: Hacker News)",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
         },
         {
-          "title": "Google AI Ultra plan in eligible coding agents",
-          "summary": "Latest AI discussion on Hacker News: Google AI Ultra plan in eligible coding agents. Points: 94. (Source: Hacker News)",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          "title": "Artex: AI autonomous penetration testing system",
+          "summary": "Latest AI discussion on Hacker News: Artex: AI autonomous penetration testing system. Points: 199. (Source: Hacker News)",
+          "url": "https://github.com/BaaRai/ARTEX"
         },
         {
-          "title": "After Oakland installed classroom air purifiers, kids missed less school",
-          "summary": "Latest AI discussion on Hacker News: After Oakland installed classroom air purifiers, kids missed less school. Points: 731. (Source: Hacker News)",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+          "summary": "Latest AI discussion on Hacker News: Two House bills target open-weight AI with KYC checks and weight-release bans. Points: 212. (Source: Hacker News)",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910"
         },
         {
-          "title": "How much water and electricity does AI use?",
-          "summary": "Latest AI discussion on Hacker News: How much water and electricity does AI use?. Points: 259. (Source: Hacker News)",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+          "summary": "Latest AI discussion on Hacker News: Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us. Points: 127. (Source: Hacker News)",
+          "url": "https://www.youtube.com/watch?v=claxN4oxDuY"
         },
         {
-          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-          "summary": "Latest AI discussion on Hacker News: Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds. Points: 117. (Source: Hacker News)",
-          "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+          "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+          "summary": "Latest AI discussion on Hacker News: Does YC still accept non-AI startups since most of the hype is all about AI?. Points: 150. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50840177"
         }
       ]
     },
