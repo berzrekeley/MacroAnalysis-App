@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 13, 2026",
+  "lastUpdated": "December 14, 2026",
   "executiveSummary": [
-    "As of December 13, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 14, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 193,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-          "summary": "Latest AI discussion on Hacker News: Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus. Points: 64. (Source: Hacker News)",
-          "url": "https://github.com/tuct/alpstuga-esphome"
+          "title": "Kaiser nurses set to strike over AI",
+          "summary": "Latest AI discussion on Hacker News: Kaiser nurses set to strike over AI. Points: 34. (Source: Hacker News)",
+          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
         },
         {
-          "title": "Search smuggling: AI rigs its research to prove its point",
-          "summary": "Latest AI discussion on Hacker News: Search smuggling: AI rigs its research to prove its point. Points: 702. (Source: Hacker News)",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "summary": "Latest AI discussion on Hacker News: AI is writing the equivalent of the public internet every 15 days. Points: 338. (Source: Hacker News)",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
         },
         {
-          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-          "summary": "Latest AI discussion on Hacker News: Show HN: AI Era: an open timeline of artificial intelligence since 1700. Points: 96. (Source: Hacker News)",
-          "url": "https://eraofai.org/"
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": "Latest AI discussion on Hacker News: AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading. Points: 90. (Source: Hacker News)",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
         },
         {
-          "title": "AI is about to bestow income inequality we've never seen before",
-          "summary": "Latest AI discussion on Hacker News: AI is about to bestow income inequality we've never seen before. Points: 69. (Source: Hacker News)",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
+          "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+          "summary": "Latest AI discussion on Hacker News: The mass delusion of RSI: Betting AI progress on hill climbing to local optima. Points: 31. (Source: Hacker News)",
+          "url": "https://twitter.com/kjaved_/status/2131425163702874339"
         },
         {
-          "title": "Ask HN: Technical books for learning AI?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: Technical books for learning AI?. Points: 353. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50854831"
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "summary": "Latest AI discussion on Hacker News: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors. Points: 411. (Source: Hacker News)",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Nvidia cuts Huang’s salary to $1",
-          "summary": "PLUS: Google's smart glasses are here...",
-          "url": "https://www.therundown.ai/articles/nvidia-cuts-huang-salary-to-1"
+          "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "summary": "Latest AI discussion on Hacker News: AI has cracked Russia's doomsday radio, the most famous numbers station. Points: 58. (Source: Hacker News)",
+          "url": "https://100toolkit.com/blog/uvb-76/"
         },
         {
-          "title": "Anthropic's Dario Amodei is TIME's Person of the Year",
-          "summary": "PLUS: Research a topic and turn it into a deck with AI...",
-          "url": "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
+          "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+          "summary": "Latest AI discussion on Hacker News: Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus. Points: 123. (Source: Hacker News)",
+          "url": "https://github.com/tuct/alpstuga-esphome"
         },
         {
-          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "summary": "Latest AI discussion on Hacker News: Updating the alignment and AI R&D risk assessments from our August Risk Report. Points: 125. (Source: Hacker News)",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
+          "title": "One-shot fifteen minute game creation as an AI benchmark",
+          "summary": "Latest AI discussion on Hacker News: One-shot fifteen minute game creation as an AI benchmark. Points: 36. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50864361"
         },
         {
-          "title": "OpenFace – A permanent archive for open-source AI models",
-          "summary": "Latest AI discussion on Hacker News: OpenFace – A permanent archive for open-source AI models. Points: 985. (Source: Hacker News)",
-          "url": "https://openface.co/"
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "summary": "Latest AI discussion on Hacker News: Search smuggling: AI rigs its research to prove its point. Points: 766. (Source: Hacker News)",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
         },
         {
-          "title": "How to make real pixel art games with AI",
-          "summary": "Latest AI discussion on Hacker News: How to make real pixel art games with AI. Points: 243. (Source: Hacker News)",
-          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "summary": "Latest AI discussion on Hacker News: Show HN: AI Era: an open timeline of artificial intelligence since 1700. Points: 100. (Source: Hacker News)",
+          "url": "https://eraofai.org/"
         }
       ]
     },
