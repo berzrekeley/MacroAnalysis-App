@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 14, 2026",
+  "lastUpdated": "December 15, 2026",
   "executiveSummary": [
-    "As of December 14, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 15, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 193,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -33,13 +33,13 @@
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "4.93%",
+      "value": "4.88%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.78%",
+      "value": "4.74%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Kaiser nurses set to strike over AI",
-          "summary": "Latest AI discussion on Hacker News: Kaiser nurses set to strike over AI. Points: 34. (Source: Hacker News)",
-          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
+          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+          "summary": "Latest AI discussion on Hacker News: Wait till AI turns its attention to papers in the humanities and social sciences. Points: 152. (Source: Hacker News)",
+          "url": "https://twitter.com/paulg/status/2132515722815316160"
         },
         {
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "summary": "Latest AI discussion on Hacker News: AI is writing the equivalent of the public internet every 15 days. Points: 338. (Source: Hacker News)",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: How do you deal with AI anxiety?. Points: 615. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50890747"
         },
         {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "summary": "Latest AI discussion on Hacker News: AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading. Points: 90. (Source: Hacker News)",
-          "url": "https://www.air.security/blog-posts/ai-hulud"
+          "title": "AI Wealth Is Transforming Philanthropy",
+          "summary": "Latest AI discussion on Hacker News: AI Wealth Is Transforming Philanthropy. Points: 38. (Source: Hacker News)",
+          "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
         },
         {
-          "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
-          "summary": "Latest AI discussion on Hacker News: The mass delusion of RSI: Betting AI progress on hill climbing to local optima. Points: 31. (Source: Hacker News)",
-          "url": "https://twitter.com/kjaved_/status/2131425163702874339"
+          "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "summary": "Latest AI discussion on Hacker News: Radio ga ga replaces screens with analog dials and e-ink display for AI audio. Points: 72. (Source: Hacker News)",
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
         },
         {
-          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-          "summary": "Latest AI discussion on Hacker News: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors. Points: 411. (Source: Hacker News)",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+          "title": "Ugh, Fine, Let's Talk About AI",
+          "summary": "Latest AI discussion on Hacker News: Ugh, Fine, Let's Talk About AI. Points: 48. (Source: Hacker News)",
+          "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "summary": "Latest AI discussion on Hacker News: AI has cracked Russia's doomsday radio, the most famous numbers station. Points: 58. (Source: Hacker News)",
-          "url": "https://100toolkit.com/blog/uvb-76/"
+          "title": "OpenAI wins back the crowd",
+          "summary": "PLUS: Answer emails with AI that knows your business...",
+          "url": "https://www.therundown.ai/articles/openai-wins-back-the-crowd"
         },
         {
-          "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-          "summary": "Latest AI discussion on Hacker News: Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus. Points: 123. (Source: Hacker News)",
-          "url": "https://github.com/tuct/alpstuga-esphome"
+          "title": "How AI is impacting Math 55 at Harvard",
+          "summary": "Latest AI discussion on Hacker News: How AI is impacting Math 55 at Harvard. Points: 94. (Source: Hacker News)",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
         },
         {
-          "title": "One-shot fifteen minute game creation as an AI benchmark",
-          "summary": "Latest AI discussion on Hacker News: One-shot fifteen minute game creation as an AI benchmark. Points: 36. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50864361"
+          "title": "Young viewers are losing interest in AI-made content",
+          "summary": "Latest AI discussion on Hacker News: Young viewers are losing interest in AI-made content. Points: 573. (Source: Hacker News)",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
         },
         {
-          "title": "Search smuggling: AI rigs its research to prove its point",
-          "summary": "Latest AI discussion on Hacker News: Search smuggling: AI rigs its research to prove its point. Points: 766. (Source: Hacker News)",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+          "title": "Kaiser nurses set to strike over AI",
+          "summary": "Latest AI discussion on Hacker News: Kaiser nurses set to strike over AI. Points: 50. (Source: Hacker News)",
+          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
         },
         {
-          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-          "summary": "Latest AI discussion on Hacker News: Show HN: AI Era: an open timeline of artificial intelligence since 1700. Points: 100. (Source: Hacker News)",
-          "url": "https://eraofai.org/"
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "summary": "Latest AI discussion on Hacker News: AI is writing the equivalent of the public internet every 15 days. Points: 445. (Source: Hacker News)",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
         }
       ]
     },
