@@ -51,7 +51,7 @@
     },
     {
       "title": "Retail Sales (MoM)",
-      "value": "0.20%",
+      "value": "-0.10%",
       "status": "Distorted - high gas prices",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "AI attack tools are making margin calls on tech debt",
-          "summary": "Latest AI discussion on Hacker News: AI attack tools are making margin calls on tech debt. Points: 46. (Source: Hacker News)",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+          "title": "Why is there such glee for AI subsuming humanity?",
+          "summary": "Latest AI discussion on Hacker News: Why is there such glee for AI subsuming humanity?. Points: 97. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50922488"
         },
         {
-          "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-          "summary": "Latest AI discussion on Hacker News: Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out. Points: 44. (Source: Hacker News)",
-          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+          "summary": "Latest AI discussion on Hacker News: $799-a-month water heater uses two RTX 4090s to heat your shower and run AI. Points: 126. (Source: Hacker News)",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
         },
         {
-          "title": "AI was cheap until we couldn't work without it",
-          "summary": "Latest AI discussion on Hacker News: AI was cheap until we couldn't work without it. Points: 134. (Source: Hacker News)",
-          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+          "title": "AI undermines decades of research on effective problem solving",
+          "summary": "Latest AI discussion on Hacker News: AI undermines decades of research on effective problem solving. Points: 165. (Source: Hacker News)",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
         },
         {
-          "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: How to interview a new Software Developer candidate in the AI age?. Points: 41. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50903238"
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "summary": "Latest AI discussion on Hacker News: Allstate has been attacked almost continuously by AI tools. Points: 291. (Source: Hacker News)",
+          "url": "https://www.allstate.com/serviceupdate"
         },
         {
-          "title": "OpenAI's Skydive runs your computer by voice",
-          "summary": "PLUS: Turn job notes into invoices with AI...",
-          "url": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice"
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "summary": "Latest AI discussion on Hacker News: Google to pay $1B, let schools opt out of AI mode in FTC settlement. Points: 399. (Source: Hacker News)",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Brazil's Nubank will provide an MCP server for AI agents",
-          "summary": "Latest AI discussion on Hacker News: Brazil's Nubank will provide an MCP server for AI agents. Points: 126. (Source: Hacker News)",
-          "url": "https://nu-mcp.nubank.com.br/?lang=en"
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "summary": "Latest AI discussion on Hacker News: 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports. Points: 552. (Source: Hacker News)",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
         },
         {
-          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-          "summary": "Latest AI discussion on Hacker News: Wait till AI turns its attention to papers in the humanities and social sciences. Points: 326. (Source: Hacker News)",
-          "url": "https://twitter.com/paulg/status/2132515722815316160"
+          "title": "Google gives music its own Nano Banana",
+          "summary": "PLUS: Turn a client email into a quote calculator with AI...",
+          "url": "https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana"
         },
         {
-          "title": "Europe’s AI prodigy buys an army of hands",
-          "summary": "PLUS: A shapeshifting delivery bot is here...",
-          "url": "https://www.therundown.ai/articles/europe-ai-prodigy-buys-an-army-of-hands"
+          "title": "AI attack tools are making margin calls on tech debt",
+          "summary": "Latest AI discussion on Hacker News: AI attack tools are making margin calls on tech debt. Points: 459. (Source: Hacker News)",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
         },
         {
-          "title": "Ask HN: How do you deal with AI anxiety?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: How do you deal with AI anxiety?. Points: 670. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50890747"
+          "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+          "summary": "Latest AI discussion on Hacker News: Can AI models think creatively? Scientists fed them fake universes to find out. Points: 92. (Source: Hacker News)",
+          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
         },
         {
-          "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-          "summary": "Latest AI discussion on Hacker News: Radio ga ga replaces screens with analog dials and e-ink display for AI audio. Points: 73. (Source: Hacker News)",
-          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+          "title": "AI was cheap until we couldn't work without it",
+          "summary": "Latest AI discussion on Hacker News: AI was cheap until we couldn't work without it. Points: 367. (Source: Hacker News)",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
         }
       ]
     },
