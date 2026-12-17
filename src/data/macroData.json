@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "December 16, 2026",
+  "lastUpdated": "December 17, 2026",
   "executiveSummary": [
-    "As of December 16, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
-    "The labor market, a key pillar of support, shows 193,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
+    "As of December 17, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
     {
@@ -27,19 +27,19 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.17%",
+      "value": "0.19%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "4.86%",
+      "value": "4.84%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.72%",
+      "value": "4.67%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -63,13 +63,13 @@
     },
     {
       "title": "Building Permits",
-      "value": "1.297M",
+      "value": "1.191M",
       "status": "Soft - cooling residential activity",
       "type": "warning"
     },
     {
       "title": "Initial Jobless Claims",
-      "value": "193,000",
+      "value": "181,000",
       "status": "Stable - primary pillar of support",
       "type": "neutral"
     },
@@ -88,11 +88,18 @@
   ],
   "adpWeeklyData": [
     {
+      "week": "Dec 12",
+      "fullDate": "Dec 12, 2026",
+      "number": 181000,
+      "delta": -14000,
+      "deltaPct": -7.18
+    },
+    {
       "week": "Dec 5",
       "fullDate": "Dec 5, 2026",
-      "number": 193000,
-      "delta": 12000,
-      "deltaPct": 6.63
+      "number": 195000,
+      "delta": 14000,
+      "deltaPct": 7.73
     },
     {
       "week": "Nov 28",
@@ -189,13 +196,6 @@
       "week": "Aug 29",
       "fullDate": "Aug 29, 2026",
       "number": 207000,
-      "delta": 3000,
-      "deltaPct": 1.47
-    },
-    {
-      "week": "Aug 22",
-      "fullDate": "Aug 22, 2026",
-      "number": 204000,
       "delta": 0,
       "deltaPct": 0
     }
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Why is there such glee for AI subsuming humanity?",
-          "summary": "Latest AI discussion on Hacker News: Why is there such glee for AI subsuming humanity?. Points: 97. (Source: Hacker News)",
+          "title": "Four states sue AI labs over safety risks",
+          "summary": "PLUS: Get ChatGPT to write emails that sound like you...",
+          "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+        },
+        {
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "summary": "Latest AI discussion on Hacker News: Show HN: I'm 80 and built a wisdom playground with AI. Points: 420. (Source: Hacker News)",
+          "url": "https://wisdomtable.ai/"
+        },
+        {
+          "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: Why is there such glee for AI subsuming humanity?. Points: 160. (Source: Hacker News)",
           "url": "https://news.ycombinator.com/item?id=50922488"
         },
         {
           "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-          "summary": "Latest AI discussion on Hacker News: $799-a-month water heater uses two RTX 4090s to heat your shower and run AI. Points: 126. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: $799-a-month water heater uses two RTX 4090s to heat your shower and run AI. Points: 218. (Source: Hacker News)",
           "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
         },
         {
           "title": "AI undermines decades of research on effective problem solving",
-          "summary": "Latest AI discussion on Hacker News: AI undermines decades of research on effective problem solving. Points: 165. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: AI undermines decades of research on effective problem solving. Points: 581. (Source: Hacker News)",
           "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
-        },
-        {
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "summary": "Latest AI discussion on Hacker News: Allstate has been attacked almost continuously by AI tools. Points: 291. (Source: Hacker News)",
-          "url": "https://www.allstate.com/serviceupdate"
-        },
-        {
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "summary": "Latest AI discussion on Hacker News: Google to pay $1B, let schools opt out of AI mode in FTC settlement. Points: 399. (Source: Hacker News)",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
         }
       ]
     },
@@ -317,8 +317,18 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "summary": "Latest AI discussion on Hacker News: Allstate has been attacked almost continuously by AI tools. Points: 540. (Source: Hacker News)",
+          "url": "https://www.allstate.com/serviceupdate"
+        },
+        {
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "summary": "Latest AI discussion on Hacker News: Google to pay $1B, let schools opt out of AI mode in FTC settlement. Points: 610. (Source: Hacker News)",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        },
+        {
           "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-          "summary": "Latest AI discussion on Hacker News: 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports. Points: 552. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports. Points: 575. (Source: Hacker News)",
           "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
         },
         {
@@ -328,18 +338,8 @@
         },
         {
           "title": "AI attack tools are making margin calls on tech debt",
-          "summary": "Latest AI discussion on Hacker News: AI attack tools are making margin calls on tech debt. Points: 459. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: AI attack tools are making margin calls on tech debt. Points: 512. (Source: Hacker News)",
           "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-        },
-        {
-          "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-          "summary": "Latest AI discussion on Hacker News: Can AI models think creatively? Scientists fed them fake universes to find out. Points: 92. (Source: Hacker News)",
-          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
-        },
-        {
-          "title": "AI was cheap until we couldn't work without it",
-          "summary": "Latest AI discussion on Hacker News: AI was cheap until we couldn't work without it. Points: 367. (Source: Hacker News)",
-          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
         }
       ]
     },
