@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 17, 2026",
+  "lastUpdated": "December 18, 2026",
   "executiveSummary": [
-    "As of December 17, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 18, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -27,19 +27,19 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.19%",
+      "value": "0.18%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "4.84%",
+      "value": "4.90%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.67%",
+      "value": "4.71%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Four states sue AI labs over safety risks",
-          "summary": "PLUS: Get ChatGPT to write emails that sound like you...",
-          "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+          "title": "Claude digs up biology’s hidden secrets",
+          "summary": "PLUS: Get better AI drafts with five questions...",
+          "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets"
         },
         {
-          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-          "summary": "Latest AI discussion on Hacker News: Show HN: I'm 80 and built a wisdom playground with AI. Points: 420. (Source: Hacker News)",
-          "url": "https://wisdomtable.ai/"
+          "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+          "summary": "Latest AI discussion on Hacker News: When the U.S. Military Implemented AI, Civilian Deaths Rose. Points: 46. (Source: Hacker News)",
+          "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/"
         },
         {
-          "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: Why is there such glee for AI subsuming humanity?. Points: 160. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50922488"
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "summary": "Latest AI discussion on Hacker News: Lies, Damned Lies, and AI Benchmarks. Points: 285. (Source: Hacker News)",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
         },
         {
-          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-          "summary": "Latest AI discussion on Hacker News: $799-a-month water heater uses two RTX 4090s to heat your shower and run AI. Points: 218. (Source: Hacker News)",
-          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+          "title": "AI companies said the quiet part out loud",
+          "summary": "Latest AI discussion on Hacker News: AI companies said the quiet part out loud. Points: 140. (Source: Hacker News)",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
         },
         {
-          "title": "AI undermines decades of research on effective problem solving",
-          "summary": "Latest AI discussion on Hacker News: AI undermines decades of research on effective problem solving. Points: 581. (Source: Hacker News)",
-          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+          "title": "The $20.6B startup giving robots a brain",
+          "summary": "PLUS: Amazon debuts a new humanoid...",
+          "url": "https://www.therundown.ai/articles/new-post-78cbba98e1a3148f"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "summary": "Latest AI discussion on Hacker News: Allstate has been attacked almost continuously by AI tools. Points: 540. (Source: Hacker News)",
-          "url": "https://www.allstate.com/serviceupdate"
+          "title": "If AI takes all the jobs, what will people do all day?",
+          "summary": "Latest AI discussion on Hacker News: If AI takes all the jobs, what will people do all day?. Points: 156. (Source: Hacker News)",
+          "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
         },
         {
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "summary": "Latest AI discussion on Hacker News: Google to pay $1B, let schools opt out of AI mode in FTC settlement. Points: 610. (Source: Hacker News)",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+          "title": "Four states sue AI labs over safety risks",
+          "summary": "PLUS: Get ChatGPT to write emails that sound like you...",
+          "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
         },
         {
-          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-          "summary": "Latest AI discussion on Hacker News: 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports. Points: 575. (Source: Hacker News)",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "summary": "Latest AI discussion on Hacker News: Show HN: I'm 80 and built a wisdom playground with AI. Points: 495. (Source: Hacker News)",
+          "url": "https://wisdomtable.ai/"
         },
         {
-          "title": "Google gives music its own Nano Banana",
-          "summary": "PLUS: Turn a client email into a quote calculator with AI...",
-          "url": "https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana"
+          "title": "You have to be disagreeable to use AI well",
+          "summary": "Latest AI discussion on Hacker News: You have to be disagreeable to use AI well. Points: 56. (Source: Hacker News)",
+          "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"
         },
         {
-          "title": "AI attack tools are making margin calls on tech debt",
-          "summary": "Latest AI discussion on Hacker News: AI attack tools are making margin calls on tech debt. Points: 512. (Source: Hacker News)",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+          "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: Why is there such glee for AI subsuming humanity?. Points: 169. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50922488"
         }
       ]
     },
