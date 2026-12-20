@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 19, 2026",
+  "lastUpdated": "December 20, 2026",
   "executiveSummary": [
-    "As of December 19, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 20, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Expanding our safeguards on AI research",
-          "summary": "Latest AI discussion on Hacker News: Expanding our safeguards on AI research. Points: 618. (Source: Hacker News)",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          "title": "Future of AI",
+          "summary": "Latest AI discussion on Hacker News: Future of AI. Points: 43. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50977135"
         },
         {
-          "title": "AIs Shouldn't Be Landlords",
-          "summary": "Latest AI discussion on Hacker News: AIs Shouldn't Be Landlords. Points: 39. (Source: Hacker News)",
-          "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/"
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "summary": "Latest AI discussion on Hacker News: Can Archives Remain Open in the Age of AI?. Points: 34. (Source: Hacker News)",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
         },
         {
-          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-          "summary": "Latest AI discussion on Hacker News: I resigned from Google today. I ran the AI interpretability team for 3 years. Points: 154. (Source: Hacker News)",
-          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+          "title": "Cancel Claude and Keep AI Research Open",
+          "summary": "Latest AI discussion on Hacker News: Cancel Claude and Keep AI Research Open. Points: 268. (Source: Hacker News)",
+          "url": "https://dumpclaude.com/"
         },
         {
-          "title": "How we moved 80% of our AI workload to a 4B model",
-          "summary": "Latest AI discussion on Hacker News: How we moved 80% of our AI workload to a 4B model. Points: 22. (Source: Hacker News)",
-          "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices"
+          "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+          "summary": "Latest AI discussion on Hacker News: Young people fear AI taking their jobs. Mounting evidence suggests they're right. Points: 69. (Source: Hacker News)",
+          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
         },
         {
-          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "summary": "Latest AI discussion on Hacker News: Major US retailers pull AI chatbot toys after troubling consumer tests. Points: 117. (Source: Hacker News)",
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "summary": "Latest AI discussion on Hacker News: Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks. Points: 87. (Source: Hacker News)",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
+          "title": "Expanding our safeguards on AI research",
+          "summary": "Latest AI discussion on Hacker News: Expanding our safeguards on AI research. Points: 792. (Source: Hacker News)",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "title": "AIs Shouldn't Be Landlords",
+          "summary": "Latest AI discussion on Hacker News: AIs Shouldn't Be Landlords. Points: 53. (Source: Hacker News)",
+          "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/"
+        },
+        {
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "summary": "Latest AI discussion on Hacker News: I resigned from Google today. I ran the AI interpretability team for 3 years. Points: 160. (Source: Hacker News)",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+        },
+        {
+          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": "Latest AI discussion on Hacker News: Major US retailers pull AI chatbot toys after troubling consumer tests. Points: 121. (Source: Hacker News)",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+        },
+        {
           "title": "Ask HN: What is the point of LICENCE in the AI age?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: What is the point of LICENCE in the AI age?. Points: 186. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: What is the point of LICENCE in the AI age?. Points: 197. (Source: Hacker News)",
           "url": "https://news.ycombinator.com/item?id=50954030"
-        },
-        {
-          "title": "TikTok's endless scroll costs $2B",
-          "summary": "PLUS: A magic mushroom pill awaits its FDA verdict...",
-          "url": "https://www.therundown.ai/articles/tiktok-endless-scroll-costs-2b"
-        },
-        {
-          "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-          "summary": "Latest AI discussion on Hacker News: \"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out. Points: 48. (Source: Hacker News)",
-          "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
-        },
-        {
-          "title": "Claude digs up biology’s hidden secrets",
-          "summary": "PLUS: Get better AI drafts with five questions...",
-          "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets"
-        },
-        {
-          "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-          "summary": "Latest AI discussion on Hacker News: When the U.S. Military Implemented AI, Civilian Deaths Rose. Points: 72. (Source: Hacker News)",
-          "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/"
         }
       ]
     },
