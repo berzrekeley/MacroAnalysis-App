@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 20, 2026",
+  "lastUpdated": "December 21, 2026",
   "executiveSummary": [
-    "As of December 20, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 21, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Future of AI",
-          "summary": "Latest AI discussion on Hacker News: Future of AI. Points: 43. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50977135"
+          "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+          "summary": "Latest AI discussion on Hacker News: Japan favoured by AI models when tested on open-ended cultural questions. Points: 57. (Source: Hacker News)",
+          "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds"
         },
         {
-          "title": "Can Archives Remain Open in the Age of AI?",
-          "summary": "Latest AI discussion on Hacker News: Can Archives Remain Open in the Age of AI?. Points: 34. (Source: Hacker News)",
-          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
+          "title": "Epic Games Prohibits AI Models to Train on Their Content",
+          "summary": "Latest AI discussion on Hacker News: Epic Games Prohibits AI Models to Train on Their Content. Points: 61. (Source: Hacker News)",
+          "url": "https://legal.epicgames.com/epicgames/tos/preview"
         },
         {
-          "title": "Cancel Claude and Keep AI Research Open",
-          "summary": "Latest AI discussion on Hacker News: Cancel Claude and Keep AI Research Open. Points: 268. (Source: Hacker News)",
-          "url": "https://dumpclaude.com/"
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+          "summary": "Latest AI discussion on Hacker News: EY study finds AI value is lost where work hasn’t been redesigned. Points: 308. (Source: Hacker News)",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
         },
         {
-          "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-          "summary": "Latest AI discussion on Hacker News: Young people fear AI taking their jobs. Mounting evidence suggests they're right. Points: 69. (Source: Hacker News)",
-          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "summary": "Latest AI discussion on Hacker News: OpenAI halts AI experiment after agents begin pursuing own goals. Points: 189. (Source: Hacker News)",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
         },
         {
-          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "summary": "Latest AI discussion on Hacker News: Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks. Points: 87. (Source: Hacker News)",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "summary": "Latest AI discussion on Hacker News: Anthropic to block Claude from being used to pretrain new AI models. Points: 557. (Source: Hacker News)",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Expanding our safeguards on AI research",
-          "summary": "Latest AI discussion on Hacker News: Expanding our safeguards on AI research. Points: 792. (Source: Hacker News)",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "summary": "Latest AI discussion on Hacker News: Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography. Points: 588. (Source: Hacker News)",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
         },
         {
-          "title": "AIs Shouldn't Be Landlords",
-          "summary": "Latest AI discussion on Hacker News: AIs Shouldn't Be Landlords. Points: 53. (Source: Hacker News)",
-          "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/"
+          "title": "Ask HN: Future of AI?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: Future of AI?. Points: 181. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=50977135"
         },
         {
-          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-          "summary": "Latest AI discussion on Hacker News: I resigned from Google today. I ran the AI interpretability team for 3 years. Points: 160. (Source: Hacker News)",
-          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "summary": "Latest AI discussion on Hacker News: Can Archives Remain Open in the Age of AI?. Points: 70. (Source: Hacker News)",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
         },
         {
-          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "summary": "Latest AI discussion on Hacker News: Major US retailers pull AI chatbot toys after troubling consumer tests. Points: 121. (Source: Hacker News)",
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+          "title": "Cancel Claude and Keep AI Research Open",
+          "summary": "Latest AI discussion on Hacker News: Cancel Claude and Keep AI Research Open. Points: 289. (Source: Hacker News)",
+          "url": "https://dumpclaude.com/"
         },
         {
-          "title": "Ask HN: What is the point of LICENCE in the AI age?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: What is the point of LICENCE in the AI age?. Points: 197. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=50954030"
+          "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+          "summary": "Latest AI discussion on Hacker News: Young people fear AI taking their jobs. Mounting evidence suggests they're right. Points: 75. (Source: Hacker News)",
+          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
         }
       ]
     },
