@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 23, 2026",
+  "lastUpdated": "December 24, 2026",
   "executiveSummary": [
-    "As of December 23, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 24, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -39,7 +39,7 @@
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.86%",
+      "value": "4.85%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -87,6 +87,13 @@
     }
   ],
   "adpWeeklyData": [
+    {
+      "week": "Dec 19",
+      "fullDate": "Dec 19, 2026",
+      "number": 181000,
+      "delta": 0,
+      "deltaPct": 0
+    },
     {
       "week": "Dec 12",
       "fullDate": "Dec 12, 2026",
@@ -191,13 +198,6 @@
       "number": 207000,
       "delta": 0,
       "deltaPct": 0
-    },
-    {
-      "week": "Aug 29",
-      "fullDate": "Aug 29, 2026",
-      "number": 207000,
-      "delta": 0,
-      "deltaPct": 0
     }
   ],
   "sectorData": [
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "summary": "Latest AI discussion on Hacker News: Jensen Huang says Nvidia will now be a frontier AI model company. Points: 691. (Source: Hacker News)",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        },
+        {
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Latest AI discussion on Hacker News: Firecracker vs. GVisor for AI Agent Sandboxes. Points: 199. (Source: Hacker News)",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+        },
+        {
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": "Latest AI discussion on Hacker News: Show HN: Tracking HN sentiment on AI labs and their models. Points: 477. (Source: Hacker News)",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+        },
+        {
           "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "summary": "Latest AI discussion on Hacker News: Air Force shoots down probable drone suspected of violating Finnish airspace. Points: 88. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: Air Force shoots down probable drone suspected of violating Finnish airspace. Points: 342. (Source: Hacker News)",
           "url": "https://yle.fi/a/74-20263893"
         },
         {
-          "title": "The Great AI Freakout Is Coming",
-          "summary": "Latest AI discussion on Hacker News: The Great AI Freakout Is Coming. Points: 112. (Source: Hacker News)",
+          "title": "The great AI freakout is coming",
+          "summary": "Latest AI discussion on Hacker News: The great AI freakout is coming. Points: 205. (Source: Hacker News)",
           "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
-        },
-        {
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?. Points: 399. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51020354"
-        },
-        {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "summary": "Latest AI discussion on Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data. Points: 735. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51016411"
-        },
-        {
-          "title": "AI is worse for the climate than previously known",
-          "summary": "Latest AI discussion on Hacker News: AI is worse for the climate than previously known. Points: 239. (Source: Hacker News)",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
+          "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+          "summary": "Latest AI discussion on Hacker News: A Former Student Tricked Me for a NYT Story About AI. He Missed the Point. Points: 147. (Source: Hacker News)",
+          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+        },
+        {
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?. Points: 532. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=51020354"
+        },
+        {
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "summary": "Latest AI discussion on Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data. Points: 829. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=51016411"
+        },
+        {
+          "title": "AI is worse for the climate than previously known",
+          "summary": "Latest AI discussion on Hacker News: AI is worse for the climate than previously known. Points: 247. (Source: Hacker News)",
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html"
+        },
+        {
           "title": "I do not consent to be governed by AI corporations",
-          "summary": "Latest AI discussion on Hacker News: I do not consent to be governed by AI corporations. Points: 475. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: I do not consent to be governed by AI corporations. Points: 504. (Source: Hacker News)",
           "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
-        },
-        {
-          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-          "summary": "Latest AI discussion on Hacker News: Mistral Discovery: Frontier AI in the hands of scientists. Points: 1541. (Source: Hacker News)",
-          "url": "https://mistral.ai/news/mistral-discovery/"
-        },
-        {
-          "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-          "summary": "Latest AI discussion on Hacker News: US hospitals are pushing AI. Nurses say it makes everything worse. Points: 89. (Source: Hacker News)",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns"
-        },
-        {
-          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: Any way we could have an additional, non-AI frontpage?. Points: 1297. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51004044"
-        },
-        {
-          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-          "summary": "Latest AI discussion on Hacker News: IACR Board Statement on AI and the Future of Open Cryptographic Research. Points: 109. (Source: Hacker News)",
-          "url": "https://iacr.org/policy/ai_statement.html"
         }
       ]
     },
