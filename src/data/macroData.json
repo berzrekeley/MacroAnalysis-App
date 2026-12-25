@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 24, 2026",
+  "lastUpdated": "December 25, 2026",
   "executiveSummary": [
-    "As of December 24, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 25, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -27,7 +27,7 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.17%",
+      "value": "0.19%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "summary": "Latest AI discussion on Hacker News: A full 0-click AirDrop chain from a TLS bug. Points: 407. (Source: Hacker News)",
+          "url": "https://calif.io/research/airdrop"
+        },
+        {
+          "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+          "summary": "Latest AI discussion on Hacker News: Meta Has Created a Circular Dead Internet of AI Advertising Hell. Points: 76. (Source: Hacker News)",
+          "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/"
+        },
+        {
+          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?. Points: 133. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=51039208"
+        },
+        {
           "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "summary": "Latest AI discussion on Hacker News: Jensen Huang says Nvidia will now be a frontier AI model company. Points: 691. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: Jensen Huang says Nvidia will now be a frontier AI model company. Points: 1252. (Source: Hacker News)",
           "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
         },
         {
-          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "summary": "Latest AI discussion on Hacker News: Firecracker vs. GVisor for AI Agent Sandboxes. Points: 199. (Source: Hacker News)",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
-        },
-        {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "summary": "Latest AI discussion on Hacker News: Show HN: Tracking HN sentiment on AI labs and their models. Points: 477. (Source: Hacker News)",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
-        },
-        {
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "summary": "Latest AI discussion on Hacker News: Air Force shoots down probable drone suspected of violating Finnish airspace. Points: 342. (Source: Hacker News)",
-          "url": "https://yle.fi/a/74-20263893"
-        },
-        {
-          "title": "The great AI freakout is coming",
-          "summary": "Latest AI discussion on Hacker News: The great AI freakout is coming. Points: 205. (Source: Hacker News)",
-          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
+          "title": "Anthropic's \"shadow company\" of AI agents",
+          "summary": "Latest AI discussion on Hacker News: Anthropic's \"shadow company\" of AI agents. Points: 102. (Source: Hacker News)",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-          "summary": "Latest AI discussion on Hacker News: A Former Student Tricked Me for a NYT Story About AI. He Missed the Point. Points: 147. (Source: Hacker News)",
-          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Latest AI discussion on Hacker News: Firecracker vs. GVisor for AI Agent Sandboxes. Points: 216. (Source: Hacker News)",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
         },
         {
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?. Points: 532. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51020354"
+          "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+          "summary": "Latest AI discussion on Hacker News: Is the booming of 2nd hand GPU market a sign that AI demand is stalling?. Points: 62. (Source: Hacker News)",
+          "url": "https://gpumart.com/listings"
         },
         {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "summary": "Latest AI discussion on Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data. Points: 829. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51016411"
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "summary": "Latest AI discussion on Hacker News: Open-source AI backers are organizing for a Washington fight. Points: 1827. (Source: Hacker News)",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
         },
         {
-          "title": "AI is worse for the climate than previously known",
-          "summary": "Latest AI discussion on Hacker News: AI is worse for the climate than previously known. Points: 247. (Source: Hacker News)",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html"
+          "title": "No human or AI has collected our security bounty yet",
+          "summary": "Latest AI discussion on Hacker News: No human or AI has collected our security bounty yet. Points: 64. (Source: Hacker News)",
+          "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/"
         },
         {
-          "title": "I do not consent to be governed by AI corporations",
-          "summary": "Latest AI discussion on Hacker News: I do not consent to be governed by AI corporations. Points: 504. (Source: Hacker News)",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": "Latest AI discussion on Hacker News: Show HN: Tracking HN sentiment on AI labs and their models. Points: 490. (Source: Hacker News)",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
         }
       ]
     },
