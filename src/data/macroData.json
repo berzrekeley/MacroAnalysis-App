@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 29, 2026",
+  "lastUpdated": "December 30, 2026",
   "executiveSummary": [
-    "As of December 29, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of December 30, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -27,7 +27,7 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.19%",
+      "value": "0.22%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "summary": "Latest AI discussion on Hacker News: Sony updates PlayStation privacy policy with AI rules users can't opt out of. Points: 516. (Source: Hacker News)",
-          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+          "title": "SpaceX covertly used Anthropic AI to train Grok",
+          "summary": "Latest AI discussion on Hacker News: SpaceX covertly used Anthropic AI to train Grok. Points: 212. (Source: Hacker News)",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
         },
         {
-          "title": "AI’s year of math breakthroughs",
-          "summary": "PLUS: Explain a confusing business metric with AI...",
-          "url": "https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs"
+          "title": "Grading our 2026 AI predictions",
+          "summary": "PLUS: Turn work notes into a year-end self-review with AI...",
+          "url": "https://www.therundown.ai/articles/grading-our-2026-ai-predictions"
         },
         {
-          "title": "AI is making everything sound the same",
-          "summary": "Latest AI discussion on Hacker News: AI is making everything sound the same. Points: 151. (Source: Hacker News)",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "summary": "Latest AI discussion on Hacker News: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months. Points: 107. (Source: Hacker News)",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
         },
         {
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": "Latest AI discussion on Hacker News: Every \"rogue AI\" incident was prompted to go rogue. Points: 428. (Source: Hacker News)",
-          "url": "https://emeraldbook.org/news/dec-2526-2/"
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "summary": "Latest AI discussion on Hacker News: AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic. Points: 61. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=51109643"
         },
         {
-          "title": "American companies must protect 'open-weight' AI from regulatory capture",
-          "summary": "Latest AI discussion on Hacker News: American companies must protect 'open-weight' AI from regulatory capture. Points: 93. (Source: Hacker News)",
-          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"
+          "title": "Ask HN: What is the end game of AI?",
+          "summary": "Latest AI discussion on Hacker News: Ask HN: What is the end game of AI?. Points: 66. (Source: Hacker News)",
+          "url": "https://news.ycombinator.com/item?id=51108165"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "Mistral AI discloses breach, asks users to rotate credentials",
-          "summary": "Latest AI discussion on Hacker News: Mistral AI discloses breach, asks users to rotate credentials. Points: 166. (Source: Hacker News)",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+          "title": "7 tech stories that shaped 2026",
+          "summary": "PLUS: Tesla&apos;s door problem hits 3.7M cars...",
+          "url": "https://www.therundown.ai/articles/7-tech-stories-that-shaped-2026"
         },
         {
-          "title": "BYD challenges Tesla’s robotaxi dream",
-          "summary": "PLUS: This bot can install 600 solar panels a day...",
-          "url": "https://www.therundown.ai/articles/byd-challenges-tesla-s-robotaxi-dream"
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "summary": "Latest AI discussion on Hacker News: Sony updates PlayStation privacy policy with AI rules users can't opt out of. Points: 719. (Source: Hacker News)",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
         },
         {
-          "title": "SomebodyGPT – Humans Replace AI",
-          "summary": "Latest AI discussion on Hacker News: SomebodyGPT – Humans Replace AI. Points: 394. (Source: Hacker News)",
-          "url": "https://somebodygpt.com/"
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "summary": "Latest AI discussion on Hacker News: Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX. Points: 181. (Source: Hacker News)",
+          "url": "https://github.com/colombo-77/trapman"
         },
         {
-          "title": "AI’s wildest year, rewound",
-          "summary": "PLUS: Find the reply you owe with Copilot in Outlook...",
-          "url": "https://www.therundown.ai/articles/ai-s-wildest-year-rewound"
+          "title": "UK jobs being 'devoured' by AI",
+          "summary": "Latest AI discussion on Hacker News: UK jobs being 'devoured' by AI. Points: 75. (Source: Hacker News)",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
         },
         {
-          "title": "US launches airstrikes on Cuba",
-          "summary": "Latest AI discussion on Hacker News: US launches airstrikes on Cuba. Points: 1134. (Source: Hacker News)",
-          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+          "title": "AI’s year of math breakthroughs",
+          "summary": "PLUS: Explain a confusing business metric with AI...",
+          "url": "https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs"
         }
       ]
     },
