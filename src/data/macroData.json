@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "December 30, 2026",
+  "lastUpdated": "December 31, 2026",
   "executiveSummary": [
-    "As of December 30, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
-    "The labor market, a key pillar of support, shows 181,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
+    "As of December 31, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "The labor market, a key pillar of support, shows 188,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
     {
@@ -27,13 +27,13 @@
     },
     {
       "title": "10Y - 2Y Spread",
-      "value": "0.22%",
+      "value": "0.23%",
       "status": "Steepening - slower growth",
       "type": "warning"
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "5.04%",
+      "value": "5.07%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
@@ -69,7 +69,7 @@
     },
     {
       "title": "Initial Jobless Claims",
-      "value": "181,000",
+      "value": "188,000",
       "status": "Stable - primary pillar of support",
       "type": "neutral"
     },
@@ -88,18 +88,25 @@
   ],
   "adpWeeklyData": [
     {
+      "week": "Dec 26",
+      "fullDate": "Dec 26, 2026",
+      "number": 188000,
+      "delta": 6000,
+      "deltaPct": 3.3
+    },
+    {
       "week": "Dec 19",
       "fullDate": "Dec 19, 2026",
-      "number": 181000,
-      "delta": 0,
-      "deltaPct": 0
+      "number": 182000,
+      "delta": 2000,
+      "deltaPct": 1.11
     },
     {
       "week": "Dec 12",
       "fullDate": "Dec 12, 2026",
-      "number": 181000,
-      "delta": -14000,
-      "deltaPct": -7.18
+      "number": 180000,
+      "delta": -15000,
+      "deltaPct": -7.69
     },
     {
       "week": "Dec 5",
@@ -189,13 +196,6 @@
       "week": "Sep 12",
       "fullDate": "Sep 12, 2026",
       "number": 198000,
-      "delta": -9000,
-      "deltaPct": -4.35
-    },
-    {
-      "week": "Sep 5",
-      "fullDate": "Sep 5, 2026",
-      "number": 207000,
       "delta": 0,
       "deltaPct": 0
     }
@@ -287,9 +287,49 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "SpaceX covertly used Anthropic AI to train Grok",
-          "summary": "Latest AI discussion on Hacker News: SpaceX covertly used Anthropic AI to train Grok. Points: 212. (Source: Hacker News)",
+          "title": "The Rundown&apos;s 2026 year in review",
+          "summary": "PLUS: Run a whole project with AI...",
+          "url": "https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review"
+        },
+        {
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "summary": "Latest AI discussion on Hacker News: Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate. Points: 417. (Source: Hacker News)",
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+        },
+        {
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "summary": "Latest AI discussion on Hacker News: California outlaws free AI tools that won't tag your pictures. Points: 172. (Source: Hacker News)",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+        },
+        {
+          "title": "The Most Important Question of the Post-AI Era",
+          "summary": "Latest AI discussion on Hacker News: The Most Important Question of the Post-AI Era. Points: 69. (Source: Hacker News)",
+          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+        },
+        {
+          "title": "Nobody asked for this AI future",
+          "summary": "Latest AI discussion on Hacker News: Nobody asked for this AI future. Points: 197. (Source: Hacker News)",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+        }
+      ]
+    },
+    {
+      "category": "Enterprise & Agentic AI",
+      "items": [
+        {
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "summary": "Latest AI discussion on Hacker News: SpaceX used Anthropic AI to train Grok. Points: 550. (Source: Hacker News)",
           "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        },
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+          "summary": "Latest AI discussion on Hacker News: Meta AI boss apologises for using slur and calling humans 'stupid'. Points: 49. (Source: Hacker News)",
+          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+        },
+        {
+          "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": "Latest AI discussion on Hacker News: Spain arrests man suspected of AI-powered cyberattack on traffic authority. Points: 65. (Source: Hacker News)",
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
         },
         {
           "title": "Grading our 2026 AI predictions",
@@ -298,48 +338,8 @@
         },
         {
           "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": "Latest AI discussion on Hacker News: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months. Points: 107. (Source: Hacker News)",
+          "summary": "Latest AI discussion on Hacker News: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months. Points: 116. (Source: Hacker News)",
           "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
-        },
-        {
-          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-          "summary": "Latest AI discussion on Hacker News: AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic. Points: 61. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51109643"
-        },
-        {
-          "title": "Ask HN: What is the end game of AI?",
-          "summary": "Latest AI discussion on Hacker News: Ask HN: What is the end game of AI?. Points: 66. (Source: Hacker News)",
-          "url": "https://news.ycombinator.com/item?id=51108165"
-        }
-      ]
-    },
-    {
-      "category": "Enterprise & Agentic AI",
-      "items": [
-        {
-          "title": "7 tech stories that shaped 2026",
-          "summary": "PLUS: Tesla&apos;s door problem hits 3.7M cars...",
-          "url": "https://www.therundown.ai/articles/7-tech-stories-that-shaped-2026"
-        },
-        {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "summary": "Latest AI discussion on Hacker News: Sony updates PlayStation privacy policy with AI rules users can't opt out of. Points: 719. (Source: Hacker News)",
-          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-        },
-        {
-          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-          "summary": "Latest AI discussion on Hacker News: Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX. Points: 181. (Source: Hacker News)",
-          "url": "https://github.com/colombo-77/trapman"
-        },
-        {
-          "title": "UK jobs being 'devoured' by AI",
-          "summary": "Latest AI discussion on Hacker News: UK jobs being 'devoured' by AI. Points: 75. (Source: Hacker News)",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
-        },
-        {
-          "title": "AI’s year of math breakthroughs",
-          "summary": "PLUS: Explain a confusing business metric with AI...",
-          "url": "https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs"
         }
       ]
     },
