@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "December 31, 2026",
+  "lastUpdated": "January 1, 2027",
   "executiveSummary": [
-    "As of December 31, 2026, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
+    "As of January 1, 2027, the U.S. macroeconomic environment is navigating a complex period of high interest rates and shifting labor market dynamics. With the Fed Funds Rate holding at 3.88% and CPI inflation tracking at 3.73%, the central bank continues its \"higher-for-longer\" stance to anchor inflation expectations. Recent headlines such as \"Retirement contribution limits will rise in 2019\" suggest that market participants remain hypersensitive to every data print, particularly around corporate earnings and consumer spending resilience.",
     "The labor market, a key pillar of support, shows 188,000 initial jobless claims, reflecting a relatively stable but cooling employment landscape. Geopolitically, events like \"Geopolitical tensions remain in focus\" introduce exogenous risks that could disrupt global energy supplies and re-ignite inflationary impulses, keeping the Federal Reserve in a defensive posture as they balance growth against price stability. Analysts are closely watching for any signs of a \"hard landing\" as the effects of previous tightening cycles continue to filter through the real economy."
   ],
   "dailyHeadlines": [
@@ -33,13 +33,13 @@
     },
     {
       "title": "10Y Treasury Rate",
-      "value": "5.07%",
+      "value": "5.06%",
       "status": "High - energy-driven inflation",
       "type": "warning"
     },
     {
       "title": "2Y Treasury Rate",
-      "value": "4.85%",
+      "value": "4.83%",
       "status": "Elevated - higher-for-longer stance",
       "type": "warning"
     },
@@ -287,29 +287,29 @@
       "category": "Frontier Model Race & Breakthroughs",
       "items": [
         {
-          "title": "The Rundown&apos;s 2026 year in review",
-          "summary": "PLUS: Run a whole project with AI...",
-          "url": "https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review"
+          "title": "The frustrations of Show HN in the AI age",
+          "summary": "Latest AI discussion on Hacker News: The frustrations of Show HN in the AI age. Points: 144. (Source: Hacker News)",
+          "url": "https://timjansen.id/p/feed/post/21"
         },
         {
-          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "summary": "Latest AI discussion on Hacker News: Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate. Points: 417. (Source: Hacker News)",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "summary": "Latest AI discussion on Hacker News: Silicon Valley's obsession with AI looks a lot like religion (2024). Points: 279. (Source: Hacker News)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
         },
         {
-          "title": "California outlaws free AI tools that won't tag your pictures",
-          "summary": "Latest AI discussion on Hacker News: California outlaws free AI tools that won't tag your pictures. Points: 172. (Source: Hacker News)",
-          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+          "title": "The Rundown’s 2027 AI predictions",
+          "summary": "PLUS: Anthropic’s hidden Claude checks cause backlash...",
+          "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions"
         },
         {
-          "title": "The Most Important Question of the Post-AI Era",
-          "summary": "Latest AI discussion on Hacker News: The Most Important Question of the Post-AI Era. Points: 69. (Source: Hacker News)",
-          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+          "title": "AI isn't out of control. Its CEOs are",
+          "summary": "Latest AI discussion on Hacker News: AI isn't out of control. Its CEOs are. Points: 186. (Source: Hacker News)",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
         },
         {
-          "title": "Nobody asked for this AI future",
-          "summary": "Latest AI discussion on Hacker News: Nobody asked for this AI future. Points: 197. (Source: Hacker News)",
-          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "summary": "Latest AI discussion on Hacker News: Honest errors or fraud? AI audits of scientific papers raise host of questions. Points: 207. (Source: Hacker News)",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
         }
       ]
     },
@@ -317,29 +317,29 @@
       "category": "Enterprise & Agentic AI",
       "items": [
         {
-          "title": "SpaceX used Anthropic AI to train Grok",
-          "summary": "Latest AI discussion on Hacker News: SpaceX used Anthropic AI to train Grok. Points: 550. (Source: Hacker News)",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+          "summary": "Latest AI discussion on Hacker News: Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation. Points: 102. (Source: Hacker News)",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
         },
         {
-          "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
-          "summary": "Latest AI discussion on Hacker News: Meta AI boss apologises for using slur and calling humans 'stupid'. Points: 49. (Source: Hacker News)",
-          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+          "title": "Microsoft's AI Chief: 15 predictions for 2027",
+          "summary": "Latest AI discussion on Hacker News: Microsoft's AI Chief: 15 predictions for 2027. Points: 77. (Source: Hacker News)",
+          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810"
         },
         {
-          "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-          "summary": "Latest AI discussion on Hacker News: Spain arrests man suspected of AI-powered cyberattack on traffic authority. Points: 65. (Source: Hacker News)",
-          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
+          "title": "Robotics&apos; wild 2026, in 7 stories",
+          "summary": "PLUS: 1X&apos;s NEO arrives in homes...",
+          "url": "https://www.therundown.ai/articles/robotics-wild-2026-in-7-stories"
         },
         {
-          "title": "Grading our 2026 AI predictions",
-          "summary": "PLUS: Turn work notes into a year-end self-review with AI...",
-          "url": "https://www.therundown.ai/articles/grading-our-2026-ai-predictions"
+          "title": "The Rundown&apos;s 2026 year in review",
+          "summary": "PLUS: Run a whole project with AI...",
+          "url": "https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review"
         },
         {
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": "Latest AI discussion on Hacker News: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months. Points: 116. (Source: Hacker News)",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "summary": "Latest AI discussion on Hacker News: Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate. Points: 526. (Source: Hacker News)",
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
         }
       ]
     },
